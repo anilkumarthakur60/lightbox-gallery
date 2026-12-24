@@ -217,7 +217,7 @@ importers:
     devDependencies:
       vitepress:
         specifier: ^1.6.4
-        version: 1.6.4(@algolia/client-search@5.55.2)(lightningcss@1.33.0)(postcss@8.5.17)(search-insights@2.17.3)(typescript@7.1.2)
+        version: 1.6.4(@algolia/client-search@5.55.2)(lightningcss@1.33.0)(postcss@8.5.17)(search-insights@2.17.3)(typescript@5.9.3)
 
   examples/element:
     dependencies:
@@ -226,8 +226,8 @@ importers:
         version: link:../../packages/element
     devDependencies:
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vite:
         specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
@@ -257,8 +257,8 @@ importers:
         specifier: ^6.4.0
         version: 6.4.0(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vite:
         specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
@@ -272,18 +272,18 @@ importers:
         specifier: workspace:*
         version: link:../../packages/solid
       solid-js:
-        specifier: ^2.0.6
-        version: 2.0.6
+        specifier: ^1.9.21
+        version: 1.9.21
     devDependencies:
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vite:
         specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
       vite-plugin-solid:
         specifier: ^2.11.17
-        version: 2.11.17(solid-js@2.0.6)(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))
+        version: 2.11.17(solid-js@1.9.21)(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))
 
   examples/svelte:
     dependencies:
@@ -301,8 +301,8 @@ importers:
         specifier: ^7.4.0
         version: 7.4.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vite:
         specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
@@ -314,8 +314,8 @@ importers:
         version: link:../../packages/core
     devDependencies:
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vite:
         specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
@@ -330,14 +330,14 @@ importers:
         version: link:../../packages/vue
       vue:
         specifier: ^3.5.48
-        version: 3.5.48(typescript@7.1.2)
+        version: 3.5.48(typescript@5.9.3)
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^6.1.2
-        version: 6.1.2(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))(vue@3.5.48(typescript@7.1.2))
+        version: 6.1.2(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vite:
         specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
@@ -352,10 +352,10 @@ importers:
         version: 31.3.0
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(postcss@8.5.35)(typescript@7.1.2)(yaml@2.9.1)
+        version: 9.0.0(postcss@8.5.35)(typescript@5.9.3)(yaml@2.9.1)
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))
@@ -368,10 +368,10 @@ importers:
     devDependencies:
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(postcss@8.5.35)(typescript@7.1.2)(yaml@2.9.1)
+        version: 9.0.0(postcss@8.5.35)(typescript@5.9.3)(yaml@2.9.1)
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
 
   packages/react:
     dependencies:
@@ -387,10 +387,10 @@ importers:
         version: 19.3.1
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(postcss@8.5.35)(typescript@7.1.2)(yaml@2.9.1)
+        version: 9.0.0(postcss@8.5.35)(typescript@5.9.3)(yaml@2.9.1)
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
 
   packages/solid:
     dependencies:
@@ -399,14 +399,14 @@ importers:
         version: link:../core
     devDependencies:
       solid-js:
-        specifier: ^2.0.6
-        version: 2.0.6
+        specifier: ^1.9.21
+        version: 1.9.21
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(postcss@8.5.35)(typescript@7.1.2)(yaml@2.9.1)
+        version: 9.0.0(postcss@8.5.35)(typescript@5.9.3)(yaml@2.9.1)
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
 
   packages/svelte:
     dependencies:
@@ -419,10 +419,10 @@ importers:
         version: 5.63.0(@typescript-eslint/types@8.77.0)
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(postcss@8.5.35)(typescript@7.1.2)(yaml@2.9.1)
+        version: 9.0.0(postcss@8.5.35)(typescript@5.9.3)(yaml@2.9.1)
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
 
   packages/vue:
     dependencies:
@@ -432,13 +432,13 @@ importers:
     devDependencies:
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(postcss@8.5.35)(typescript@7.1.2)(yaml@2.9.1)
+        version: 9.0.0(postcss@8.5.35)(typescript@5.9.3)(yaml@2.9.1)
       typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
+        specifier: ^5.7.2
+        version: 5.9.3
       vue:
         specifier: ^3.5.48
-        version: 3.5.48(typescript@7.1.2)
+        version: 3.5.48(typescript@5.9.3)
 
 packages:
 
@@ -1548,10 +1548,6 @@ packages:
   '@shikijs/vscode-textmate@10.0.2':
     resolution: {integrity: sha512-83yeghZ2xxin3Nj8z1NMd/NCuca+gsYXswywDy5bHvwlWL8tpTQmzGeUuHd9FC3E/SBEMvzJRwWEOz5gGes9Qg==}
 
-  '@solidjs/signals@2.0.6':
-    resolution: {integrity: sha512-AY8ZIcCPLAuS0MBX0QhDUtZmrah6rvfqIoUYoepDhugQG2IcCJ/qLpmwl+6uilF9K6Rn4ZT1OMqtq1ucgqJ2Dg==}
-    engines: {node: '>=22.12.0'}
-
   '@sveltejs/acorn-typescript@1.0.13':
     resolution: {integrity: sha512-wgKggnhZVL9Bfx1OaKKTrYY9BFRk6C8UAkQNUcIv1+llzYrIqy+RZm5HPKzn0NpEBvTVhTqB4kQyllZywsRBRQ==}
     peerDependencies:
@@ -1685,132 +1681,6 @@ packages:
   '@typescript-eslint/visitor-keys@8.77.0':
     resolution: {integrity: sha512-e9PamQeZQ8a69fJwJ4jX18GIGFUgnax2uKBVWJlXznN7wJI8crevWDo3hKIDE5Yw9MAwlb7ICG/uV3DAq4EfsQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript/typescript-aix-ppc64@7.1.2':
-    resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
-    engines: {node: '>=16.20.0'}
-    cpu: [ppc64]
-    os: [aix]
-
-  '@typescript/typescript-android-arm64@7.1.2':
-    resolution: {integrity: sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [android]
-
-  '@typescript/typescript-darwin-arm64@7.1.2':
-    resolution: {integrity: sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@typescript/typescript-darwin-x64@7.1.2':
-    resolution: {integrity: sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [darwin]
-
-  '@typescript/typescript-freebsd-arm64@7.1.2':
-    resolution: {integrity: sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [freebsd]
-
-  '@typescript/typescript-freebsd-x64@7.1.2':
-    resolution: {integrity: sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [freebsd]
-
-  '@typescript/typescript-linux-arm64@7.1.2':
-    resolution: {integrity: sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [linux]
-
-  '@typescript/typescript-linux-arm@7.1.2':
-    resolution: {integrity: sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm]
-    os: [linux]
-
-  '@typescript/typescript-linux-loong64@7.1.2':
-    resolution: {integrity: sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==}
-    engines: {node: '>=16.20.0'}
-    cpu: [loong64]
-    os: [linux]
-
-  '@typescript/typescript-linux-mips64el@7.1.2':
-    resolution: {integrity: sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [mips64el]
-    os: [linux]
-
-  '@typescript/typescript-linux-ppc64@7.1.2':
-    resolution: {integrity: sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==}
-    engines: {node: '>=16.20.0'}
-    cpu: [ppc64]
-    os: [linux]
-
-  '@typescript/typescript-linux-riscv64@7.1.2':
-    resolution: {integrity: sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [riscv64]
-    os: [linux]
-
-  '@typescript/typescript-linux-s390x@7.1.2':
-    resolution: {integrity: sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [s390x]
-    os: [linux]
-
-  '@typescript/typescript-linux-x64@7.1.2':
-    resolution: {integrity: sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [linux]
-
-  '@typescript/typescript-netbsd-arm64@7.1.2':
-    resolution: {integrity: sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [netbsd]
-
-  '@typescript/typescript-netbsd-x64@7.1.2':
-    resolution: {integrity: sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [netbsd]
-
-  '@typescript/typescript-openbsd-arm64@7.1.2':
-    resolution: {integrity: sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [openbsd]
-
-  '@typescript/typescript-openbsd-x64@7.1.2':
-    resolution: {integrity: sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [openbsd]
-
-  '@typescript/typescript-sunos-x64@7.1.2':
-    resolution: {integrity: sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [sunos]
-
-  '@typescript/typescript-win32-arm64@7.1.2':
-    resolution: {integrity: sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [win32]
-
-  '@typescript/typescript-win32-x64@7.1.2':
-    resolution: {integrity: sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [win32]
 
   '@ungap/structured-clone@1.3.3':
     resolution: {integrity: sha512-60YRaenCQcVjYEKOcG824+DRGGIQ3VKErcBoAEDJZz5bKIs2ZG+X/H9Nk+Q6EVkwJk5QNApxbrc5QtBSwtrXAg==}
@@ -2830,15 +2700,15 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  seroval-plugins@1.9.1:
-    resolution: {integrity: sha512-tu5L02e0+ebhJpw7ODw10mUvGiRiAJxswfW8qqNEyCA+FjXGOutG48e3sp/kkMY9Fs9xrBVs+JI94SNstRTpDw==}
-    engines: {node: '>=20'}
+  seroval-plugins@1.6.12:
+    resolution: {integrity: sha512-+reiwp/lYxiyctSrdvX7OQ1YLrcbWYgBiZrhSFL+V43b0/DGRLNVSDyZINbQe+tWplPOI2fw2dPrdv6hcc09kQ==}
+    engines: {node: '>=10'}
     peerDependencies:
-      seroval: ^1.8.0
+      seroval: ^1.0
 
-  seroval@1.9.5:
-    resolution: {integrity: sha512-oNr6ehlrUNc3AaxwYEiqWxolMnAXj4GZmQ6IlNrgfUmkMzJ6Bg2+RWcIPIfldhpYVOwkI61TJBujemAPfMsc7A==}
-    engines: {node: '>=20'}
+  seroval@1.6.12:
+    resolution: {integrity: sha512-CqbIVfk/7GL3ITwZI55lcPbpQbjHZ2DD5cUj4iH7E9YsCfHNJV1mx7yNp86Z84w5IpmkZZS/2s5vPOWmVWSdQg==}
+    engines: {node: '>=10'}
 
   shebang-command@2.0.0:
     resolution: {integrity: sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==}
@@ -2859,9 +2729,8 @@ packages:
     resolution: {integrity: sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==}
     engines: {node: '>=20'}
 
-  solid-js@2.0.6:
-    resolution: {integrity: sha512-DhF2/EuNONgW5WLzfqnNC6mdCD5ubSjBZjnj1SW5/8U+B+pPRL6jg6pv82uJHRjtyOT05otgF1vzai9SHk6Lxg==}
-    engines: {node: '>=22.12.0'}
+  solid-js@1.9.21:
+    resolution: {integrity: sha512-KN9H1aPHJHJG3si1y1PUJVohSellzJ2U2ls7HyfaRgYhBuVcXt7djyrLrEShDERfF1V0KfRvNa/QoMowawQbVQ==}
 
   solid-refresh@0.6.3:
     resolution: {integrity: sha512-F3aPsX6hVw9ttm5LYlth8Q15x6MlI/J3Dn+o3EQyRTtTxidepSTwAYdozt01/YA+7ObcciagGEyXIopGZzQtbA==}
@@ -2992,11 +2861,6 @@ packages:
   typescript@5.9.3:
     resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
     engines: {node: '>=14.17'}
-    hasBin: true
-
-  typescript@7.1.2:
-    resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
-    engines: {node: '>=16.20.0'}
     hasBin: true
 
   ufo@1.6.4:
@@ -4150,8 +4014,6 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.0.2': {}
 
-  '@solidjs/signals@2.0.6': {}
-
   '@sveltejs/acorn-typescript@1.0.13(acorn@8.19.2)':
     dependencies:
       acorn: 8.19.2
@@ -4325,69 +4187,6 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       eslint-visitor-keys: 5.0.1
 
-  '@typescript/typescript-aix-ppc64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-android-arm64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-darwin-arm64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-darwin-x64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-freebsd-arm64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-freebsd-x64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-arm64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-arm@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-loong64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-mips64el@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-ppc64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-riscv64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-s390x@7.1.2':
-    optional: true
-
-  '@typescript/typescript-linux-x64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-netbsd-arm64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-netbsd-x64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-openbsd-arm64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-openbsd-x64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-sunos-x64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-win32-arm64@7.1.2':
-    optional: true
-
-  '@typescript/typescript-win32-x64@7.1.2':
-    optional: true
-
   '@ungap/structured-clone@1.3.3': {}
 
   '@vitejs/plugin-react@6.4.0(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))':
@@ -4395,16 +4194,16 @@ snapshots:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
 
-  '@vitejs/plugin-vue@5.2.4(vite@5.4.21(lightningcss@1.33.0))(vue@3.5.48(typescript@7.1.2))':
+  '@vitejs/plugin-vue@5.2.4(vite@5.4.21(lightningcss@1.33.0))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       vite: 5.4.21(lightningcss@1.33.0)
-      vue: 3.5.48(typescript@7.1.2)
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@vitejs/plugin-vue@6.1.2(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))(vue@3.5.48(typescript@7.1.2))':
+  '@vitejs/plugin-vue@6.1.2(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
-      vue: 3.5.48(typescript@7.1.2)
+      vue: 3.5.48(typescript@5.9.3)
 
   '@vitest/coverage-v8@5.1.2(vitest@5.1.2)':
     dependencies:
@@ -4509,20 +4308,20 @@ snapshots:
 
   '@vue/shared@3.5.48': {}
 
-  '@vueuse/core@12.8.2(typescript@7.1.2)':
+  '@vueuse/core@12.8.2(typescript@5.9.3)':
     dependencies:
       '@types/web-bluetooth': 0.0.21
       '@vueuse/metadata': 12.8.2
-      '@vueuse/shared': 12.8.2(typescript@7.1.2)
-      vue: 3.5.48(typescript@7.1.2)
+      '@vueuse/shared': 12.8.2(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
 
-  '@vueuse/integrations@12.8.2(focus-trap@7.8.0)(typescript@7.1.2)':
+  '@vueuse/integrations@12.8.2(focus-trap@7.8.0)(typescript@5.9.3)':
     dependencies:
-      '@vueuse/core': 12.8.2(typescript@7.1.2)
-      '@vueuse/shared': 12.8.2(typescript@7.1.2)
-      vue: 3.5.48(typescript@7.1.2)
+      '@vueuse/core': 12.8.2(typescript@5.9.3)
+      '@vueuse/shared': 12.8.2(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
       focus-trap: 7.8.0
     transitivePeerDependencies:
@@ -4530,9 +4329,9 @@ snapshots:
 
   '@vueuse/metadata@12.8.2': {}
 
-  '@vueuse/shared@12.8.2(typescript@7.1.2)':
+  '@vueuse/shared@12.8.2(typescript@5.9.3)':
     dependencies:
-      vue: 3.5.48(typescript@7.1.2)
+      vue: 3.5.48(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
 
@@ -4591,12 +4390,12 @@ snapshots:
       html-entities: 2.3.3
       parse5: 7.3.0
 
-  babel-preset-solid@1.9.12(@babel/core@7.29.7)(solid-js@2.0.6):
+  babel-preset-solid@1.9.12(@babel/core@7.29.7)(solid-js@1.9.21):
     dependencies:
       '@babel/core': 7.29.7
       babel-plugin-jsx-dom-expressions: 0.40.7(@babel/core@7.29.7)
     optionalDependencies:
-      solid-js: 2.0.6
+      solid-js: 1.9.21
 
   balanced-match@4.0.4: {}
 
@@ -5435,11 +5234,11 @@ snapshots:
 
   semver@7.8.5: {}
 
-  seroval-plugins@1.9.1(seroval@1.9.5):
+  seroval-plugins@1.6.12(seroval@1.6.12):
     dependencies:
-      seroval: 1.9.5
+      seroval: 1.6.12
 
-  seroval@1.9.5: {}
+  seroval@1.6.12: {}
 
   shebang-command@2.0.0:
     dependencies:
@@ -5462,18 +5261,18 @@ snapshots:
 
   sisteransi@2.0.1: {}
 
-  solid-js@2.0.6:
+  solid-js@1.9.21:
     dependencies:
-      '@solidjs/signals': 2.0.6
-      seroval: 1.9.5
-      seroval-plugins: 1.9.1(seroval@1.9.5)
+      csstype: 3.2.4
+      seroval: 1.6.12
+      seroval-plugins: 1.6.12(seroval@1.6.12)
 
-  solid-refresh@0.6.3(solid-js@2.0.6):
+  solid-refresh@0.6.3(solid-js@1.9.21):
     dependencies:
       '@babel/generator': 7.29.7
       '@babel/helper-module-imports': 7.29.7
       '@babel/types': 7.29.7
-      solid-js: 2.0.6
+      solid-js: 1.9.21
     transitivePeerDependencies:
       - supports-color
 
@@ -5570,7 +5369,7 @@ snapshots:
 
   ts-interface-checker@0.1.13: {}
 
-  tsup@9.0.0(postcss@8.5.35)(typescript@7.1.2)(yaml@2.9.1):
+  tsup@9.0.0(postcss@8.5.35)(typescript@5.9.3)(yaml@2.9.1):
     dependencies:
       bundle-require: 5.1.0(esbuild@0.28.2)
       cac: 7.1.1
@@ -5591,7 +5390,7 @@ snapshots:
       tree-kill: 1.2.2
     optionalDependencies:
       postcss: 8.5.35
-      typescript: 7.1.2
+      typescript: 5.9.3
     transitivePeerDependencies:
       - jiti
       - tsx
@@ -5615,30 +5414,6 @@ snapshots:
       - tsrs
 
   typescript@5.9.3: {}
-
-  typescript@7.1.2:
-    optionalDependencies:
-      '@typescript/typescript-aix-ppc64': 7.1.2
-      '@typescript/typescript-android-arm64': 7.1.2
-      '@typescript/typescript-darwin-arm64': 7.1.2
-      '@typescript/typescript-darwin-x64': 7.1.2
-      '@typescript/typescript-freebsd-arm64': 7.1.2
-      '@typescript/typescript-freebsd-x64': 7.1.2
-      '@typescript/typescript-linux-arm': 7.1.2
-      '@typescript/typescript-linux-arm64': 7.1.2
-      '@typescript/typescript-linux-loong64': 7.1.2
-      '@typescript/typescript-linux-mips64el': 7.1.2
-      '@typescript/typescript-linux-ppc64': 7.1.2
-      '@typescript/typescript-linux-riscv64': 7.1.2
-      '@typescript/typescript-linux-s390x': 7.1.2
-      '@typescript/typescript-linux-x64': 7.1.2
-      '@typescript/typescript-netbsd-arm64': 7.1.2
-      '@typescript/typescript-netbsd-x64': 7.1.2
-      '@typescript/typescript-openbsd-arm64': 7.1.2
-      '@typescript/typescript-openbsd-x64': 7.1.2
-      '@typescript/typescript-sunos-x64': 7.1.2
-      '@typescript/typescript-win32-arm64': 7.1.2
-      '@typescript/typescript-win32-x64': 7.1.2
 
   ufo@1.6.4: {}
 
@@ -5687,14 +5462,14 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-plugin-solid@2.11.17(solid-js@2.0.6)(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1)):
+  vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1)):
     dependencies:
       '@babel/core': 7.29.7
       '@types/babel__core': 7.20.5
-      babel-preset-solid: 1.9.12(@babel/core@7.29.7)(solid-js@2.0.6)
+      babel-preset-solid: 1.9.12(@babel/core@7.29.7)(solid-js@1.9.21)
       merge-anything: 5.1.7
-      solid-js: 2.0.6
-      solid-refresh: 0.6.3(solid-js@2.0.6)
+      solid-js: 1.9.21
+      solid-refresh: 0.6.3(solid-js@1.9.21)
       vite: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
       vitefu: 1.1.3(vite@8.4.6(esbuild@0.28.2)(yaml@2.9.1))
     transitivePeerDependencies:
@@ -5726,7 +5501,7 @@ snapshots:
     optionalDependencies:
       vite: 8.4.6(esbuild@0.28.2)(yaml@2.9.1)
 
-  vitepress@1.6.4(@algolia/client-search@5.55.2)(lightningcss@1.33.0)(postcss@8.5.17)(search-insights@2.17.3)(typescript@7.1.2):
+  vitepress@1.6.4(@algolia/client-search@5.55.2)(lightningcss@1.33.0)(postcss@8.5.17)(search-insights@2.17.3)(typescript@5.9.3):
     dependencies:
       '@docsearch/css': 3.8.2
       '@docsearch/js': 3.8.2(@algolia/client-search@5.55.2)(search-insights@2.17.3)
@@ -5735,17 +5510,17 @@ snapshots:
       '@shikijs/transformers': 2.5.0
       '@shikijs/types': 2.5.0
       '@types/markdown-it': 14.1.2
-      '@vitejs/plugin-vue': 5.2.4(vite@5.4.21(lightningcss@1.33.0))(vue@3.5.48(typescript@7.1.2))
+      '@vitejs/plugin-vue': 5.2.4(vite@5.4.21(lightningcss@1.33.0))(vue@3.5.48(typescript@5.9.3))
       '@vue/devtools-api': 7.7.10
       '@vue/shared': 3.5.39
-      '@vueuse/core': 12.8.2(typescript@7.1.2)
-      '@vueuse/integrations': 12.8.2(focus-trap@7.8.0)(typescript@7.1.2)
+      '@vueuse/core': 12.8.2(typescript@5.9.3)
+      '@vueuse/integrations': 12.8.2(focus-trap@7.8.0)(typescript@5.9.3)
       focus-trap: 7.8.0
       mark.js: 8.11.1
       minisearch: 7.2.0
       shiki: 2.5.0
       vite: 5.4.21(lightningcss@1.33.0)
-      vue: 3.5.48(typescript@7.1.2)
+      vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
       postcss: 8.5.17
     transitivePeerDependencies:
@@ -5798,7 +5573,7 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vue@3.5.48(typescript@7.1.2):
+  vue@3.5.48(typescript@5.9.3):
     dependencies:
       '@vue/compiler-dom': 3.5.48
       '@vue/compiler-sfc': 3.5.48
@@ -5806,7 +5581,7 @@ snapshots:
       '@vue/server-renderer': 3.5.48
       '@vue/shared': 3.5.48
     optionalDependencies:
-      typescript: 7.1.2
+      typescript: 5.9.3
 
   w3c-xmlserializer@6.0.0:
     dependencies:
