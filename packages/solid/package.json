@@ -54,8 +54,8 @@
     "solid-js": "^1.8.0"
   },
   "devDependencies": {
-    "solid-js": "^1.9.14",
-    "tsup": "^8.5.1",
+    "solid-js": "^1.9.21",
+    "tsup": "^9.0.0",
     "typescript": "^5.7.2"
   }
 }

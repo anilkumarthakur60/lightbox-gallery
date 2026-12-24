@@ -53,7 +53,7 @@
     "@anil-labs/lightbox-gallery-core": "workspace:^"
   },
   "devDependencies": {
-    "tsup": "^8.5.1",
+    "tsup": "^9.0.0",
     "typescript": "^5.7.2"
   }
 }
