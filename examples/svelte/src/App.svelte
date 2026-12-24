@@ -147,9 +147,9 @@
     <div class="section-head">
       <h2><span class="n">01</span> Basic gallery</h2>
       <p class="desc">
-        Click a thumbnail and it opens with a FLIP zoom. Wheel/pinch zoom, swipe, arrows, <kbd
-          >f</kbd
-        >
+        Click a thumbnail and it opens with a FLIP zoom. Wheel/pinch zoom, swipe, arrows, <kbd>
+          f
+        </kbd>
         and <kbd>Esc</kbd> all work.
       </p>
       <p class="use"><b>Use it for</b> portfolios, product shots, any grid of photos.</p>
@@ -161,9 +161,9 @@
     <div class="section-head">
       <h2><span class="n">02</span> Mixed media</h2>
       <p class="desc">
-        One gallery, many types images, an MP4 video, a YouTube embed and a raw HTML slide (via <code
-          >type</code
-        >).
+        One gallery, many types images, an MP4 video, a YouTube embed and a raw HTML slide (via <code>
+          type
+        </code>).
       </p>
       <p class="use"><b>Use it for</b> mixed image + video galleries, case studies, press kits.</p>
     </div>
@@ -229,23 +229,27 @@
     </div>
     <div class="card-wrap">
       <div class="swatches">
-        <button class="swatch sw-dark" onclick={() => openThemed({ theme: 'dark' })}
-          >Dark<small>the default</small></button
+        <button class="swatch sw-dark" onclick={() => openThemed({ theme: 'dark' })}>
+          Dark<small>the default</small>
+        </button>
+        <button class="swatch sw-light" onclick={() => openThemed({ theme: 'light' })}>
+          Light<small>theme: 'light'</small>
+        </button>
+        <button class="swatch sw-auto" onclick={() => openThemed({ theme: 'auto' })}>
+          Auto<small>follows the OS</small>
+        </button>
+        <button
+          class="swatch sw-glass"
+          onclick={() => openThemed({ className: 'lbg-theme-glass' })}
         >
-        <button class="swatch sw-light" onclick={() => openThemed({ theme: 'light' })}
-          >Light<small>theme: 'light'</small></button
-        >
-        <button class="swatch sw-auto" onclick={() => openThemed({ theme: 'auto' })}
-          >Auto<small>follows the OS</small></button
-        >
-        <button class="swatch sw-glass" onclick={() => openThemed({ className: 'lbg-theme-glass' })}
-          >Glass<small>frosted blur</small></button
-        >
+          Glass<small>frosted blur</small>
+        </button>
         <button
           class="swatch sw-minimal"
           onclick={() => openThemed({ className: 'lbg-theme-minimal' })}
-          >Minimal<small>bare UI</small></button
         >
+          Minimal<small>bare UI</small>
+        </button>
       </div>
     </div>
   </section>
@@ -293,15 +297,19 @@
           onclick={() => {
             ensureApi()
             api.toggleSlideshow()
-          }}>Slideshow</button
+          }}
         >
+          Slideshow
+        </button>
         <button
           class="btn"
           onclick={() => {
             ensureApi()
             api.toggleFullscreen()
-          }}>Fullscreen</button
+          }}
         >
+          Fullscreen
+        </button>
       </div>
       <div class="thumbs" bind:this={apiGrid}>
         {#each PHOTOS as item, i (i)}
