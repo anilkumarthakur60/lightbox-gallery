@@ -11,7 +11,7 @@
   "dependencies": {
     "@anil-labs/lightbox-gallery-core": "workspace:*",
     "@anil-labs/lightbox-gallery-solid": "workspace:*",
-    "solid-js": "^1.9.21"
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
     "typescript": "^5.7.2",
